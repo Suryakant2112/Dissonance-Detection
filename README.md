@@ -36,17 +36,23 @@ If gate score → 0 → Low conflict
 ## How to Run
 
 ### Step 1 — Extract Features
+```bash
 python feature_extraction/text_feature_extraction.py
 python feature_extraction/image_feature_extraction.py
 python feature_extraction/audio_feature_extraction.py
+```
 
 
 ### Step 2 — Train Model
+```bash
 python training/train.py
+```
 
 
 ### Step 3 — Analyze Results
+```bash
 python analysis/analyze.py
+```
 
 
 ## Technologies Used
